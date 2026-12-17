@@ -1,0 +1,260 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>DOM Learning | Home</title>
+    <link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+</head>
+<body>
+<div class="dashboard" id="home">
+    <header class="navbar">
+        <a href="#home" class="logo">
+            DOM <span>Learning</span>
+        </a>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#courses">Courses</a>
+            <a href="#exercises">Exercises</a>
+            <a href="#projects">Projects</a>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#admin">Admin</a>
+        </nav>
+        <div class="profile">
+            <span class="online-dot"></span>
+            <span>Student</span>
+            <span class="xp">⭐ 672 XP</span>
+            <span class="level">Level 3</span>
+        </div>
+    </header>
+    <main class="container">
+        <section class="welcome-banner">
+            <div class="banner-content">
+                <span class="welcome-label">YOUR LEARNING JOURNEY</span>
+                <h1>Welcome to DOM Learning</h1>
+                <p>
+                    Learn JavaScript DOM concepts through simple lessons,
+                    practical examples and interactive exercises.
+                </p>
+                <div class="banner-buttons">
+                    <a href="#courses" class="btn-primary">
+                        Continue Learning
+                    </a>
+                    <a href="#dashboard" class="btn-secondary">
+                        View Dashboard
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section class="stats-grid" id="dashboard">
+            <div class="stat-card">
+                <div class="stat-icon purple">📚</div>
+                <h2>6</h2>
+                <p>Lessons Completed</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon blue">💻</div>
+                <h2>8</h2>
+                <p>Exercises Solved</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon yellow">⭐</div>
+                <h2>672</h2>
+                <p>Total XP</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon orange">🔥</div>
+                <h2>1</h2>
+                <p>Day Streak</p>
+            </div>
+        </section>
+        <section class="courses-section" id="courses">
+            <div class="section-heading">
+                <div>
+                    <h2>🌐 JavaScript & DOM Development</h2>
+                    <p>Master JavaScript DOM from basics to advanced concepts.</p>
+                </div>
+            </div>
+            <div class="course-grid">
+                <article class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">🎯</div>
+                        <div class="course-details">
+                            <span>START HERE</span>
+                            <h3>JavaScript Basics</h3>
+                        </div>
+                        <button class="expand-btn"
+                            aria-label="Expand JavaScript Basics"
+                            aria-expanded="false">⌄</button>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>0% Complete</span>
+                        <span>0/5</span>
+                    </div>
+                    <div class="lesson-list">
+                        <a href="#courses">01. Introduction to JavaScript</a>
+                        <a href="#courses">02. Variables and Data Types</a>
+                        <a href="#courses">03. JavaScript Functions</a>
+                        <a href="#courses">04. Conditions and Loops</a>
+                        <a href="#courses">05. Practice Exercises</a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">📦</div>
+                        <div class="course-details">
+                            <span>MODULE 1</span>
+                            <h3>DOM Introduction</h3>
+                        </div>
+                        <button class="expand-btn"
+                            aria-label="Expand DOM Introduction"
+                            aria-expanded="false">⌄</button>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>0% Complete</span>
+                        <span>0/5</span>
+                    </div>
+                    <div class="lesson-list">
+                        <a href="#courses">01. What is DOM?</a>
+                        <a href="#courses">02. DOM Tree Structure</a>
+                        <a href="#courses">03. Window and Document</a>
+                        <a href="#courses">04. HTML Elements as Objects</a>
+                        <a href="#courses">05. DOM Practice</a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">🔍</div>
+                        <div class="course-details">
+                            <span>MODULE 2</span>
+                            <h3>DOM Selectors</h3>
+                        </div>
+                        <button class="expand-btn"
+                            aria-label="Expand DOM Selectors"
+                            aria-expanded="false">⌄</button>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>0% Complete</span>
+                        <span>0/5</span>
+                    </div>
+                    <div class="lesson-list">
+                        <a href="#courses">01. getElementById()</a>
+                        <a href="#courses">02. getElementsByClassName()</a>
+                        <a href="#courses">03. getElementsByTagName()</a>
+                        <a href="#courses">04. querySelector()</a>
+                        <a href="#courses">05. querySelectorAll()</a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">✏️</div>
+                        <div class="course-details">
+                            <span>MODULE 3</span>
+                            <h3>DOM Manipulation</h3>
+                        </div>
+                        <button class="expand-btn"
+                            aria-label="Expand DOM Manipulation"
+                            aria-expanded="false">⌄</button>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>0% Complete</span>
+                        <span>0/5</span>
+                    </div>
+                    <div class="lesson-list">
+                        <a href="#courses">01. innerHTML and innerText</a>
+                        <a href="#courses">02. textContent</a>
+                        <a href="#courses">03. Change CSS with JavaScript</a>
+                        <a href="#courses">04. Create Elements</a>
+                        <a href="#courses">05. Remove Elements</a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">⚡</div>
+                        <div class="course-details">
+                            <span>MODULE 4</span>
+                            <h3>DOM Events</h3>
+                        </div>
+                        <button class="expand-btn"
+                            aria-label="Expand DOM Events"
+                            aria-expanded="false">⌄</button>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>0% Complete</span>
+                        <span>0/5</span>
+                    </div>
+                    <div class="lesson-list">
+                        <a href="#courses">01. Click Events</a>
+                        <a href="#courses">02. Mouse Events</a>
+                        <a href="#courses">03. Keyboard Events</a>
+                        <a href="#courses">04. Event Bubbling</a>
+                        <a href="#courses">05. Event Delegation</a>
+                    </div>
+                </article>
+                <article class="course-card">
+                    <div class="course-header">
+                        <div class="course-icon">🧩</div>
+                        <div class="course-details">
+                            <span>MODULE 5</span>
+                            <h3>Advanced DOM</h3>
+                        </div>
+                        <button class="expand-btn"
+                            aria-label="Expand Advanced DOM"
+                            aria-expanded="false">⌄</button>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                    <div class="progress-info">
+                        <span>0% Complete</span>
+                        <span>0/5</span>
+                    </div>
+                    <div class="lesson-list">
+                        <a href="#courses">01. DOM Traversal</a>
+                        <a href="#courses">02. Parent and Children</a>
+                        <a href="#courses">03. HTML Attributes</a>
+                        <a href="#courses">04. Forms and Validation</a>
+                        <a href="#courses">05. DOM Projects</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+        <section class="extra-grid">
+            <div class="extra-card" id="exercises">
+                <span>🧠</span>
+                <h3>Practice Exercises</h3>
+                <p>Test your understanding of DOM concepts.</p>
+                <a href="#courses">Explore Exercises →</a>
+            </div>
+            <div class="extra-card" id="projects">
+                <span>🚀</span>
+                <h3>Mini Projects</h3>
+                <p>Apply your learning with practical projects.</p>
+                <a href="#courses">Explore Projects →</a>
+            </div>
+        </section>
+        <footer>
+            <h3>DOM Learning</h3>
+            <p>Learn. Practice. Build.</p>
+            <small>© 2026 DOM Learning. All rights reserved.</small>
+        </footer>
+    </main>
+</div>
+</body>
+</html>
